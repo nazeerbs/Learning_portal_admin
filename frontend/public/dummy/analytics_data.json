@@ -1,0 +1,60 @@
+{
+    "summary": {
+    "totalLearners": 120,
+    "activeThisWeek": 45,
+    "avgCompletionPct": 0.68
+    },
+    "courses": [
+    {
+    "id": "c1",
+    "title": "React Basics",
+    "students": 50,
+    "avgTimeMinutes": 75,
+    "dropOffRate": 0.15,
+    "engagement": [
+    { "date": "Mon", "active": 10 },
+    { "date": "Tue", "active": 15 },
+    { "date": "Wed", "active": 8 },
+    { "date": "Thu", "active": 12 },
+    { "date": "Fri", "active": 5 }
+    ]
+    },
+    {
+    "id": "c2",
+    "title": "Node.js Fundamentals",
+    "students": 70,
+    "avgTimeMinutes": 90,
+    "dropOffRate": 0.25,
+    "engagement": [
+    { "date": "Mon", "active": 20 },
+    { "date": "Tue", "active": 10 },
+    { "date": "Wed", "active": 18 },
+    { "date": "Thu", "active": 15 },
+    { "date": "Fri", "active": 7 }
+    ]
+    },
+    {
+    "id": "c3",
+    "title": "Advanced Redux",
+    "students": 30,
+    "avgTimeMinutes": 110,
+    "dropOffRate": 0.10,
+    "engagement": [
+    { "date": "Mon", "active": 8 },
+    { "date": "Tue", "active": 9 },
+    { "date": "Wed", "active": 7 },
+    { "date": "Thu", "active": 11 },
+    { "date": "Fri", "active": 4 }
+    ]
+    }
+    ],
+    "heatmap": [
+    [{ "count": 5 }, { "count": 3 }],
+    [{ "count": 8 }, { "count": 4 }],
+    [{ "count": 6 }, { "count": 7 }],
+    [{ "count": 10 }, { "count": 2 }],
+    [{ "count": 3 }, { "count": 5 }],
+    [{ "count": 7 }, { "count": 6 }],
+    [{ "count": 4 }, { "count": 8 }]
+    ]
+    }

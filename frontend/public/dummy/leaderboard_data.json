@@ -1,0 +1,20 @@
+{
+    "userStats": {
+      "rank": 12,
+      "points": 950,
+      "badges": ["bronze", "bronze", "bronze"]
+    },
+    "rankings": [
+      { "rank": 1, "user": "Alex Johnson", "points": 1550, "badges": ["gold", "silver", "bronze"] },
+      { "rank": 2, "user": "Sarah Chen", "points": 1480, "badges": ["gold", "silver"] },
+      { "rank": 3, "user": "Mike Rodriguez", "points": 1320, "badges": ["bronze"] },
+      { "rank": 4, "user": "Emily White", "points": 1290, "badges": ["bronze"] },
+      { "rank": 5, "user": "David Lee", "points": 1150, "badges": ["silver", "bronze"] },
+      { "rank": 6, "user": "Jae Park", "points": 1080, "badges": ["silver"] },
+      { "rank": 7, "user": "Wei Lin", "points": 1050, "badges": ["bronze"] },
+      { "rank": 8, "user": "Sam Patel", "points": 1020, "badges": [] },
+      { "rank": 12, "user": "You", "points": 950, "badges": ["bronze", "bronze", "bronze"] },
+      { "rank": 15, "user": "Chris Green", "points": 880, "badges": [] }
+    ]
+  }
+  
